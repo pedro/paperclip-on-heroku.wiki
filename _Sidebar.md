@@ -1,1 +1,2 @@
-[[page 1|Page1]]
+[[Testing]]
+[[Second Page]]
