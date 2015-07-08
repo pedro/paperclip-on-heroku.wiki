@@ -1,1 +1,1 @@
-[Page1]
+[[page 1|Page1]]
